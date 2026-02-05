@@ -44,18 +44,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaandev&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaandev&theme=tokyonight" />
-</p>
-
----
-
 ## 🧠 Şu Aralar
 
 - 🔧 Yeni backend mimarileri deniyorum  
